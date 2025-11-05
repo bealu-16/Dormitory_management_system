@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Dormitory Management System</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome (single link) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Dormitory Management System</h1>
+
+      <!-- Form to add a student -->
+      <form id="studentForm">
+        <div class="input-group">
+          <i class="fa fa-user" aria-hidden="true"></i>
+          <input type="text" id="name" placeholder="Student Name" required>
+        </div>
+
+        <div class="input-group">
+          <i class="fa fa-door-open" aria-hidden="true"></i>
+          <input type="text" id="room" placeholder="Room Number">
+        </div>
+
+        <div class="input-group">
+          <i class="fa fa-building-columns" aria-hidden="true"></i>
+          <input type="text" id="department" placeholder="Department" required>
+        </div>
+
+        <div class="input-group">
+          <i class="fa fa-phone" aria-hidden="true"></i>
+          <input type="text" id="contact" placeholder="Contact Number" required>
+        </div>
+
+        <button type="submit">Add Student</button>
+      </form>
+
+      <!-- Search and sort -->
+      <div class="search-sort">
+        <input type="text" id="search" placeholder="Search by Name or Room" />
+        <select id="sort">
+          <option value="">Sort by</option>
+          <option value="name">Name</option>
+          <option value="room">Room Number</option>
+        </select>
+      </div>
+
+      <!-- Table to display students -->
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Room</th>
+              <th>Department</th>
+              <th>Contact</th>
+              <th>Occupancy</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="studentList">
+            <!-- JS will populate this -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
